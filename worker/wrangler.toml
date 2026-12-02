@@ -6,3 +6,7 @@ account_id = "a7ed6b5b0372096df9c0e1c731028070"
 [build]
 command = ""
 watch_dir = "."
+
+[[kv_namespaces]]
+binding = "PROFILE_SVGS"
+id = "06f10ce4add9467f86ff3d16c90cb464"

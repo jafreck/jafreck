@@ -8,12 +8,13 @@ on:
     branches: [main]
     paths:
       - 'scripts/generate_*.py'
+      - 'scripts/upload_kv.py'
 
 jobs:
   update:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,9 +32,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GH_PAT || github.token }}
 
-      - name: Commit & push
-        run: |
-          git config user.name  'Jacob Freck'
-          git config user.email 'jafreck@outlook.com'
-          git add assets/*.svg
-          git diff --cached --quiet || (git commit -m 'chore: update stats svgs' && git push)
+      - name: Upload SVGs to Cloudflare KV
+        run: python scripts/upload_kv.py
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
