@@ -240,25 +240,25 @@
 <g class="line-6">
 <text x="44.8" y="210">
 <tspan class="t-stat">🔥  Current Streak     </tspan>
-<tspan class="t-val">133</tspan>
+<tspan class="t-val">135</tspan>
 <tspan class="t-stat"> days   </tspan>
-<tspan class="t-range">Jul 21 – Nov 30</tspan>
+<tspan class="t-range">Jul 21 – Dec 02</tspan>
 </text>
 </g>
 <g class="line-7">
 <text x="44.8" y="232">
 <tspan class="t-stat">🏆  Longest Streak     </tspan>
-<tspan class="t-val">133</tspan>
+<tspan class="t-val">135</tspan>
 <tspan class="t-stat"> days   </tspan>
-<tspan class="t-range">Jul 21 – Nov 30</tspan>
+<tspan class="t-range">Jul 21 – Dec 02</tspan>
 </text>
 </g>
 <g class="line-8">
 <text x="44.8" y="254">
 <tspan class="t-stat">⭐  Total Commits     </tspan>
-<tspan class="t-val">5705</tspan>
+<tspan class="t-val">5822</tspan>
 <tspan class="t-stat">         </tspan>
-<tspan class="t-range">Sep 08, 2017 – Dec 01, 2026</tspan>
+<tspan class="t-range">Sep 08, 2017 – Dec 02, 2026</tspan>
 </text>
 </g>
 <g class="line-10">
@@ -268,18 +268,18 @@
 <text class="t-header" x="28" y="342"><tspan class="typed">  LANGUAGE          USAGE</tspan></text>
 </g>
 <g class="line-14">
-<text x="44.8" y="386" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#dea584" opacity="1.0"><tspan class="typed">●</tspan></text>
-<text class="t" x="61.599999999999994" y="386"><tspan class="typed">Rust      </tspan></text>
-<text x="162.4" y="386" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#dea584" opacity="1.0"><tspan class="typed">██████████</tspan></text>
+<text x="44.8" y="386" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#3178c6" opacity="1.0"><tspan class="typed">●</tspan></text>
+<text class="t" x="61.599999999999994" y="386"><tspan class="typed">TypeScript</tspan></text>
+<text x="162.4" y="386" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#3178c6" opacity="1.0"><tspan class="typed">██████████</tspan></text>
 <text class="t-dim" x="246.4" y="386"><tspan class="typed">░░░░░░░░░░</tspan></text>
-<text class="t-bright" x="338.79999999999995" y="386"><tspan class="typed"> 48.5%</tspan></text>
+<text class="t-bright" x="338.79999999999995" y="386"><tspan class="typed"> 47.6%</tspan></text>
 </g>
 <g class="line-15">
-<text x="44.8" y="408" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#3178c6" opacity="1.0"><tspan class="typed">●</tspan></text>
-<text class="t" x="61.599999999999994" y="408"><tspan class="typed">TypeScript</tspan></text>
-<text x="162.4" y="408" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#3178c6" opacity="1.0"><tspan class="typed">█████████</tspan></text>
+<text x="44.8" y="408" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#dea584" opacity="1.0"><tspan class="typed">●</tspan></text>
+<text class="t" x="61.599999999999994" y="408"><tspan class="typed">Rust      </tspan></text>
+<text x="162.4" y="408" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#dea584" opacity="1.0"><tspan class="typed">█████████</tspan></text>
 <text class="t-dim" x="238.0" y="408"><tspan class="typed">░░░░░░░░░░░</tspan></text>
-<text class="t-bright" x="338.79999999999995" y="408"><tspan class="typed"> 46.4%</tspan></text>
+<text class="t-bright" x="338.79999999999995" y="408"><tspan class="typed"> 47.4%</tspan></text>
 </g>
 <g class="line-16">
 <text x="44.8" y="430" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#8f14e9" opacity="1.0"><tspan class="typed">●</tspan></text>
@@ -293,14 +293,14 @@
 <text class="t" x="61.599999999999994" y="452"><tspan class="typed">Ada       </tspan></text>
 <text x="162.4" y="452" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#02f88c" opacity="1.0"><tspan class="typed">█</tspan></text>
 <text class="t-dim" x="170.8" y="452"><tspan class="typed">░░░░░░░░░░░░░░░░░░░</tspan></text>
-<text class="t-bright" x="338.79999999999995" y="452"><tspan class="typed">  1.6%</tspan></text>
+<text class="t-bright" x="338.79999999999995" y="452"><tspan class="typed">  1.5%</tspan></text>
 </g>
 <g class="line-18">
 <text x="44.8" y="474" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#3572A5" opacity="1.0"><tspan class="typed">●</tspan></text>
 <text class="t" x="61.599999999999994" y="474"><tspan class="typed">Python    </tspan></text>
 <text x="162.4" y="474" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#3572A5" opacity="1.0"><tspan class="typed">█</tspan></text>
 <text class="t-dim" x="170.8" y="474"><tspan class="typed">░░░░░░░░░░░░░░░░░░░</tspan></text>
-<text class="t-bright" x="338.79999999999995" y="474"><tspan class="typed">  1.2%</tspan></text>
+<text class="t-bright" x="338.79999999999995" y="474"><tspan class="typed">  1.1%</tspan></text>
 </g>
 <g class="line-19">
 <text x="44.8" y="496" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#89e051" opacity="1.0"><tspan class="typed">●</tspan></text>
@@ -317,9 +317,9 @@
 <text class="t-bright" x="338.79999999999995" y="518"><tspan class="typed">  0.1%</tspan></text>
 </g>
 <g class="line-21">
-<text x="44.8" y="540" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#012456" opacity="1.0"><tspan class="typed">●</tspan></text>
-<text class="t" x="61.599999999999994" y="540"><tspan class="typed">PowerShell</tspan></text>
-<text x="162.4" y="540" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#012456" opacity="1.0"><tspan class="typed">█</tspan></text>
+<text x="44.8" y="540" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#f1e05a" opacity="1.0"><tspan class="typed">●</tspan></text>
+<text class="t" x="61.599999999999994" y="540"><tspan class="typed">JavaScript</tspan></text>
+<text x="162.4" y="540" font-family="'SF Mono', 'Fira Code', 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace" font-size="14px" fill="#f1e05a" opacity="1.0"><tspan class="typed">█</tspan></text>
 <text class="t-dim" x="170.8" y="540"><tspan class="typed">░░░░░░░░░░░░░░░░░░░</tspan></text>
 <text class="t-bright" x="338.79999999999995" y="540"><tspan class="typed">  0.1%</tspan></text>
 </g>
