@@ -7,6 +7,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'pins.toml'
       - 'scripts/generate_*.py'
       - 'scripts/upload_kv.py'
 
@@ -29,6 +30,7 @@ jobs:
           python scripts/generate_terminal_hacker.py
           python scripts/generate_terminal_macos.py
           python scripts/generate_invaders_v2.py
+          python scripts/generate_pins.py
         env:
           GITHUB_TOKEN: ${{ secrets.GH_PAT || github.token }}
 

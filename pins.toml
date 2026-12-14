@@ -1,0 +1,23 @@
+username = "jafreck"
+worker_url = "https://profile-stats.jafreck.workers.dev"
+
+[[sections]]
+id = "active"
+title = "01 // active tools"
+accent = "blue"
+badge = "active"
+repos = ["AAMF", "Lore", "swarmtop", "scip-ada"]
+
+[[sections]]
+id = "benchmarks"
+title = "02 // aamf migration benchmarks"
+accent = "green"
+badge = "benchmark"
+repos = ["zstdr", "lz4r"]
+
+[[sections]]
+id = "research"
+title = "03 // systems & ml research"
+accent = "purple"
+badge = "research"
+repos = ["anvil-llm", "ironmill"]
