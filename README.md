@@ -8,7 +8,7 @@
 
 <!-- PINS:START -->
 
-### `01 //` active tools
+### `01 //` aamf & scip indexers
 
 <p>
   <a href="https://github.com/jafreck/AAMF">
@@ -19,11 +19,40 @@
     </picture>
   </a>
   &nbsp;
+  <a href="https://github.com/jafreck/scip-ada">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://profile-stats.jafreck.workers.dev/pin/scip-ada?theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://profile-stats.jafreck.workers.dev/pin/scip-ada?theme=light" />
+      <img src="https://profile-stats.jafreck.workers.dev/pin/scip-ada?theme=dark" alt="jafreck/scip-ada" width="48.5%" />
+    </picture>
+  </a>
+</p>
+<p>
+  <a href="https://github.com/jafreck/scip-erlang">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://profile-stats.jafreck.workers.dev/pin/scip-erlang?theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://profile-stats.jafreck.workers.dev/pin/scip-erlang?theme=light" />
+      <img src="https://profile-stats.jafreck.workers.dev/pin/scip-erlang?theme=dark" alt="jafreck/scip-erlang" width="48.5%" />
+    </picture>
+  </a>
+</p>
+
+### `02 //` agent tools
+
+<p>
   <a href="https://github.com/jafreck/Lore">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://profile-stats.jafreck.workers.dev/pin/lore?theme=dark" />
       <source media="(prefers-color-scheme: light)" srcset="https://profile-stats.jafreck.workers.dev/pin/lore?theme=light" />
       <img src="https://profile-stats.jafreck.workers.dev/pin/lore?theme=dark" alt="jafreck/Lore" width="48.5%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/jafreck/CADRE">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://profile-stats.jafreck.workers.dev/pin/cadre?theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://profile-stats.jafreck.workers.dev/pin/cadre?theme=light" />
+      <img src="https://profile-stats.jafreck.workers.dev/pin/cadre?theme=dark" alt="jafreck/CADRE" width="48.5%" />
     </picture>
   </a>
 </p>
@@ -36,16 +65,16 @@
     </picture>
   </a>
   &nbsp;
-  <a href="https://github.com/jafreck/scip-ada">
+  <a href="https://github.com/jafreck/genai-top">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://profile-stats.jafreck.workers.dev/pin/scip-ada?theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://profile-stats.jafreck.workers.dev/pin/scip-ada?theme=light" />
-      <img src="https://profile-stats.jafreck.workers.dev/pin/scip-ada?theme=dark" alt="jafreck/scip-ada" width="48.5%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://profile-stats.jafreck.workers.dev/pin/genai-top?theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://profile-stats.jafreck.workers.dev/pin/genai-top?theme=light" />
+      <img src="https://profile-stats.jafreck.workers.dev/pin/genai-top?theme=dark" alt="jafreck/genai-top" width="48.5%" />
     </picture>
   </a>
 </p>
 
-### `02 //` aamf migration benchmarks
+### `03 //` aamf migration benchmarks
 
 <p>
   <a href="https://github.com/jafreck/zstdr">
@@ -65,7 +94,7 @@
   </a>
 </p>
 
-### `03 //` systems & ml research
+### `04 //` systems & ml research
 
 <p>
   <a href="https://github.com/jafreck/anvil-llm">
