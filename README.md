@@ -74,9 +74,17 @@
   </a>
 </p>
 
-### `03 //` aamf migration benchmarks
+### `03 //` aamf migrations
 
 <p>
+  <a href="https://github.com/jafreck/sqlite-rs">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://profile-stats.jafreck.workers.dev/pin/sqlite-rs?theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://profile-stats.jafreck.workers.dev/pin/sqlite-rs?theme=light" />
+      <img src="https://profile-stats.jafreck.workers.dev/pin/sqlite-rs?theme=dark" alt="jafreck/sqlite-rs" width="48.5%" />
+    </picture>
+  </a>
+  &nbsp;
   <a href="https://github.com/jafreck/zstdr">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://profile-stats.jafreck.workers.dev/pin/zstdr?theme=dark" />
@@ -84,7 +92,8 @@
       <img src="https://profile-stats.jafreck.workers.dev/pin/zstdr?theme=dark" alt="jafreck/zstdr" width="48.5%" />
     </picture>
   </a>
-  &nbsp;
+</p>
+<p>
   <a href="https://github.com/jafreck/lz4r">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://profile-stats.jafreck.workers.dev/pin/lz4r?theme=dark" />

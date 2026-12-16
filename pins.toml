@@ -20,11 +20,11 @@ badge = "tool"
 repos = ["Lore", "CADRE", "swarmtop", "genai-top"]
 
 [[sections]]
-id = "benchmarks"
-title = "03 // aamf migration benchmarks"
+id = "migrations"
+title = "03 // aamf migrations"
 accent = "green"
-badge = "benchmark"
-repos = ["zstdr", "lz4r"]
+badge = "migration"
+repos = ["sqlite-rs", "zstdr", "lz4r"]
 
 [[sections]]
 id = "research"
