@@ -2,33 +2,35 @@ username = "jafreck"
 worker_url = "https://profile-stats.jafreck.workers.dev"
 
 [[sections]]
-id = "aamf"
-title = "01 // aamf & scip indexers"
+id = "core"
+title = "01 // core stack"
 accent = "blue"
-badge = "scip"
+badge = "core"
 repos = [
   { name = "AAMF", badge = "framework" },
-  "scip-ada",
-  "scip-erlang",
+  { name = "Lore", badge = "mcp" },
+  { name = "CADRE", badge = "runtime" },
+  { name = "git-snaptree", badge = "cli" },
 ]
 
 [[sections]]
-id = "tools"
-title = "02 // agent tools"
-accent = "cyan"
-badge = "tool"
-repos = ["Lore", "CADRE", "swarmtop", "genai-top"]
-
-[[sections]]
 id = "migrations"
-title = "03 // aamf migrations"
+title = "02 // migrations & indexers"
 accent = "green"
 badge = "migration"
-repos = ["sqlite-rs", "zstdr", "lz4r"]
+repos = [
+  "zstdr",
+  "lz4r",
+  { name = "scip-ada", badge = "scip" },
+  { name = "scip-erlang", badge = "scip" },
+]
 
 [[sections]]
-id = "research"
-title = "04 // systems & ml research"
-accent = "purple"
-badge = "research"
-repos = ["anvil-llm", "ironmill"]
+id = "tooling"
+title = "03 // agent tooling"
+accent = "cyan"
+badge = "tool"
+repos = [
+  "genai-top",
+  "swarmtop",
+]
