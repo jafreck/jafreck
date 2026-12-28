@@ -11,11 +11,11 @@
 ### `01 //` core stack
 
 <p>
-  <a href="https://github.com/jafreck/RAA">
+  <a href="https://github.com/jafreck/RewriteAlmostAnything">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://profile-stats.jafreck.workers.dev/pin/raa?theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://profile-stats.jafreck.workers.dev/pin/raa?theme=light" />
-      <img src="https://profile-stats.jafreck.workers.dev/pin/raa?theme=dark" alt="jafreck/RAA" width="48.5%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://profile-stats.jafreck.workers.dev/pin/rewritealmostanything?theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://profile-stats.jafreck.workers.dev/pin/rewritealmostanything?theme=light" />
+      <img src="https://profile-stats.jafreck.workers.dev/pin/rewritealmostanything?theme=dark" alt="jafreck/RewriteAlmostAnything" width="48.5%" />
     </picture>
   </a>
   &nbsp;
