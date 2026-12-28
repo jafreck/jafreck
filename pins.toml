@@ -7,7 +7,7 @@ title = "01 // core stack"
 accent = "blue"
 badge = "core"
 repos = [
-  { name = "AAMF", badge = "framework" },
+  { name = "RAA", badge = "framework" },
   { name = "Lore", badge = "mcp" },
   { name = "CADRE", badge = "runtime" },
   { name = "git-snaptree", badge = "cli" },
